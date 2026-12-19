@@ -3,8 +3,8 @@ An online retailer wants to understand what drives revenue, which product catego
 
 ## Dataset
 This project includes two **synthetic, generated datasets**:
-- `data/orders.csv` — 3,600 order records with order value, discount, category, channel, payment method, delivery time, support tickets and order status.
-- `data/customers.csv` — 900 customer records with segment, city and signup date.
+- `data/orders.csv` - 3,600 order records with order value, discount, category, channel, payment method, delivery time, support tickets and order status.
+- `data/customers.csv` - 900 customer records with segment, city and signup date.
 
 ## Tools
 Python (pandas, matplotlib), SQL, and Power BI.
