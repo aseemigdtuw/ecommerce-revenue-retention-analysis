@@ -9,6 +9,8 @@ This project includes two **synthetic, generated datasets**:
 ## Tools
 Python (pandas, matplotlib), SQL, and Power BI.
 
+<img width="650" height="390" alt="dashboard" src="https://github.com/user-attachments/assets/665986e7-caca-47d8-8052-b9f6ecc6dd40" />
+
 ## Metric	Result
 Valid orders	: 3,460
 Net revenue	: ₹93,21,719
