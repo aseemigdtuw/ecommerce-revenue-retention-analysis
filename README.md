@@ -6,8 +6,14 @@ This project includes two **synthetic, generated datasets**:
 - `data/orders.csv` - 3,600 order records with order value, discount, category, channel, payment method, delivery time, support tickets and order status.
 - `data/customers.csv` - 900 customer records with segment, city and signup date.
 
-## Tools
-Python (pandas, matplotlib), SQL, and Power BI.
+## Project Workflow
+1. **Data Cleaning (Python):** Cleaned and preprocessed the e-commerce dataset using Pandas and NumPy.
+2. **Exploratory Data Analysis:** Examined sales trends, customer behaviour, product categories, and return patterns.
+3. **SQL Analysis:** Used SQL queries to analyse monthly revenue, category performance, sales channels, and customer retention.
+4. **Dashboard Development (Power BI):** Created an interactive dashboard to visualize key KPIs, revenue trends, and customer metrics.
+5. **Business Insights:** Identified sales patterns, high-performing categories, and opportunities to improve customer retention and reduce returns.
+
+**Tools:** Python, Pandas, NumPy, SQL, Power BI, Excel
 
 <img width="650" height="390" alt="dashboard" src="https://github.com/user-attachments/assets/665986e7-caca-47d8-8052-b9f6ecc6dd40" />
 
